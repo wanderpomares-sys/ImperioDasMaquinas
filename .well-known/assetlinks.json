@@ -1,8 +1,11 @@
 [{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "br.com.imperiodasmaquinaspesadas.twa",
-        "sha256_cert_fingerprints": ["8A:92:96:9B:FA:EF:25:89:45:3B:2F:CB:11:A1:DC:D6:8E:D2:32:8A:36:D5:9E:3B:BE:67:42:C3:48:A5:C5:C1"]
-      }
-    }]
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "br.com.imperiodasmaquinaspesadas.twa",
+    "sha256_cert_fingerprints": [
+      "03:54:E5:38:B1:36:C4:1A:20:88:31:83:F9:93:71:94:B7:50:B8:BB:85:70:AF:23:70:66:B8:74:96:F8:D9:E0",
+      "8A:92:96:9B:FA:EF:25:89:45:3B:2F:CB:11:A1:DC:D6:8E:D2:32:8A:36:D5:9E:3B:BE:67:42:C3:48:A5:C5:C1"
+    ]
+  }
+}]
